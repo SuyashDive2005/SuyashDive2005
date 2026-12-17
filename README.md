@@ -96,10 +96,10 @@ I’m a web developer who builds scalable and efficient web applications. I enjo
   LeetCode Stats
 </h3>
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Suyash1987?theme=dark&font=source_code_pro&ext=heatmap)](https://leetcode.com/u/Suyash1987/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Suyash1987?theme=dark&font=source_code_pro&ext=heatmap)](https://leetcode.com/u/NoVa_435/)
 
 **Practice Profiles:**  
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Suyash1987/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/NoVa_435/)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/hexen_cypher7)
 
 ---
