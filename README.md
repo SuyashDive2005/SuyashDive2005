@@ -108,7 +108,7 @@ I’m a web developer who builds scalable and efficient web applications. I enjo
   <img src="https://media.giphy.com/media/3o7aCTfyhYawdOXcFW/giphy.gif" width="40"/>
   Let’s Connect
 </h3>
-<a href="https://drive.google.com/file/d/1TV01TdMdZt6yGv26pgx0-o2faCI9CxFu/view?usp=drive_link" target="_blank">
+<a href="https://drive.google.com/file/d/1BG5hvYaI38eUdbGLRk5QCg-rBtVlNYoH/view?usp=sharing" target="_blank">
   <img src="https://img.shields.io/badge/Resume-View-34A853?style=for-the-badge&logo=google-drive&logoColor=white"/>
 </a>
 <a href="mailto:divesuyash@gmail.com">
